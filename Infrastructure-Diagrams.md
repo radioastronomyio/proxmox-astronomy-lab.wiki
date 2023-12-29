@@ -12,4 +12,5 @@
 
 # Lab K3S Kubernetes Cluster
 
-![k3s-cluster drawio](https://github.com/vintagedon/proxmoxlab/assets/4473026/8fe652b6-a992-41bf-89eb-7ab400ec7bd2)
+![k3s-cluster](https://github.com/vintagedon/proxmoxlab/assets/4473026/c2c8cbce-521e-45ac-9f68-98480818e84c)
+
