@@ -14,3 +14,8 @@
 
 ![k3s-cluster](https://github.com/vintagedon/proxmoxlab/assets/4473026/c2c8cbce-521e-45ac-9f68-98480818e84c)
 
+# Workflow Overviews
+
+Some of the workflows that I have in the lab.
+
+![soc-automation-workflow-v1 drawio](https://github.com/vintagedon/proxmoxlab/assets/4473026/6fb1f6c2-c6e5-4684-aa27-9b707d5d7caa)
