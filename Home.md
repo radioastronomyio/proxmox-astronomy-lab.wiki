@@ -1,17 +1,24 @@
 ![github-proxmoxhomelab-cover](https://github.com/vintagedon/proxmoxlab/assets/4473026/c6b964cd-0d73-47a6-ae1b-7e682c53c2ca)
 
-## About the Project
+## What is the Proxmox Virtualization Home Lab?
 
-This is my rather extensive home lab project, mostly built on AMD Mini PCs with a small Fortinet firewall. The lab currently consists of a 4-node Proxmox v8 cluster, along with a stand-alone Server 2022 Datacenter box that runs all of my Windows VMs including serving as a development and scripting box for Windows / Hyper-V.
+This repository serves as a blueprint and reference point for building a Proxmox cluster for development and learning modern technologies such as virtualization, containers, DevOps, GitOps, automation and more.
 
-# Infrastructure Diagrams
-General infrastructure and design diagrams  
-https://github.com/vintagedon/proxmoxlab/wiki/Infrastructure-Diagrams
+## What and who is the Proxmox Virtualization Home Lab for?
 
-# Lab Hardware
-List of primary hardware used in the lab  
-https://github.com/vintagedon/proxmoxlab/wiki/Lab-Hardware
+Beginners and experienced IT pros can benefit alike from not just the lab itself, but from the experience building out a fully functional cluster. Not to mention a nice project to put on your resume or show off during a job interview.
 
-# Technology Reference List
-Extensive list of links to technologies I use in the lab including links to 'lab licenses' for items like Portainer BE  
-https://github.com/vintagedon/proxmoxlab/wiki/Technology-Reference-List
+## How to use the Proxmox Virtualization Home Lab
+
+The wiki is laid out in a modular format, making ad hoc access easy.
+
+### Workflow
+
+If you wish to use the wiki as a step by step guide to setting up your own cluster, this is a loose workflow.
+
+* Proxmox Cluster
+  - Install, Update and Configure Proxmox
+  - Configure Proxmox Networking
+  - Configure Proxmox Cluster
+  - Configure Cluster Storage
+  - Tips and Tricks
