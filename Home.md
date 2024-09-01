@@ -8,15 +8,15 @@ Welcome to the official Wiki for Project Synapse! This project is an ongoing exp
 
 This Wiki is your go-to resource for everything related to Project Synapse. Here’s what you can find:
 
-- **[Project Introduction](https://github.com/your-repo/wiki/Project-Introduction)**: Learn about the vision, goals, and ethical standards guiding Project Synapse.
-- **[Lab Setup Guide](https://github.com/your-repo/wiki/Lab-Setup-Guide)**: Step-by-step instructions for replicating the lab environment.
-- **[Infrastructure Diagrams](https://github.com/your-repo/wiki/Infrastructure-Diagrams)**: Visual representations of the current infrastructure.
-- **[Current Lab Stats](https://github.com/your-repo/wiki/Current-Lab-Stats)**: Up-to-date statistics on lab resources, including hardware specs and usage.
-- **[Current VM List](https://github.com/your-repo/wiki/Current-VM-List)**: A comprehensive list of all VMs running in the lab, along with their configurations.
-- **[AI and ML Workflows](https://github.com/your-repo/wiki/AI-and-ML-Workflows)**: Documentation on the AI models and workflows used in the project.
-- **[DevOps Practices](https://github.com/your-repo/wiki/DevOps-Practices)**: Learn about the CI/CD pipelines, Infrastructure as Code (IaC), and other DevOps methodologies implemented.
-- **[Use Cases and Applications](https://github.com/your-repo/wiki/Use-Cases-and-Applications)**: Real-world applications and case studies stemming from the project.
-- **[Contributing](https://github.com/your-repo/wiki/Contributing)**: Guidelines on how to contribute to Project Synapse.
+- **[Project Introduction](https://github.com/vintagedon/ai-ops-home-lab/wiki/Project-Introduction)**: Learn about the vision, goals, and ethical standards guiding Project Synapse.
+- **[Lab Setup Guide](https://github.com/vintagedon/ai-ops-home-lab/wiki/Lab-Setup-Guide)**: Step-by-step instructions for replicating the lab environment.
+- **[Infrastructure Diagrams](https://github.com/vintagedon/ai-ops-home-lab/wiki/Infrastructure-Diagrams)**: Visual representations of the current infrastructure.
+- **[Current Lab Stats](https://github.com/vintagedon/ai-ops-home-lab/wiki/Current-Lab-Stats)**: Up-to-date statistics on lab resources, including hardware specs and usage.
+- **[Current VM List](https://github.com/vintagedon/ai-ops-home-lab/wiki/Current-VM-List)**: A comprehensive list of all VMs running in the lab, along with their configurations.
+- **[AI and ML Workflows](https://github.com/vintagedon/ai-ops-home-lab/wiki/AI-and-ML-Workflows)**: Documentation on the AI models and workflows used in the project.
+- **[DevOps Practices](https://github.com/vintagedon/ai-ops-home-lab/wiki/DevOps-Practices)**: Learn about the CI/CD pipelines, Infrastructure as Code (IaC), and other DevOps methodologies implemented.
+- **[Use Cases and Applications](https://github.com/vintagedon/ai-ops-home-lab/wiki/Use-Cases-and-Applications)**: Real-world applications and case studies stemming from the project.
+- **[Contributing](https://github.com/vintagedon/ai-ops-home-lab/wiki/Contributing)**: Guidelines on how to contribute to Project Synapse.
 
 ## How to Navigate
 
