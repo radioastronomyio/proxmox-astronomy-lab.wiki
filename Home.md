@@ -11,7 +11,7 @@ This Wiki is your go-to resource for everything related to Project Synapse. Here
 - **[Project Introduction](https://github.com/vintagedon/ai-ops-home-lab/wiki/Project-Introduction)**: Learn about the vision, goals, and ethical standards guiding Project Synapse.
 - **[Lab Setup Guide](https://github.com/vintagedon/ai-ops-home-lab/wiki/Lab-Setup-Guide)**: Step-by-step instructions for replicating the lab environment.
 - **[Infrastructure Diagrams](https://github.com/vintagedon/ai-ops-home-lab/wiki/Infrastructure-Diagrams)**: Visual representations of the current infrastructure.
-- **[Current Lab Stats](https://github.com/vintagedon/ai-ops-home-lab/wiki/Current-Lab-Stats)**: Up-to-date statistics on lab resources, including hardware specs and usage.
+- **[Mini Lab Hardware Overview](https://github.com/vintagedon/ai-ops-home-lab/wiki/Lab-Hardware:-Mini-Lab-(Prototype))**: Hardware guide to the mini PC lab still up and running, along with some design theory notes.
 - **[Current VM List](https://github.com/vintagedon/ai-ops-home-lab/wiki/Current-VM-List)**: A comprehensive list of all VMs running in the lab, along with their configurations.
 - **[AI and ML Workflows](https://github.com/vintagedon/ai-ops-home-lab/wiki/AI-and-ML-Workflows)**: Documentation on the AI models and workflows used in the project.
 - **[DevOps Practices](https://github.com/vintagedon/ai-ops-home-lab/wiki/DevOps-Practices)**: Learn about the CI/CD pipelines, Infrastructure as Code (IaC), and other DevOps methodologies implemented.
