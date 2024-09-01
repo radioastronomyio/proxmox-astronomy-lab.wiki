@@ -1,24 +1,40 @@
-![github-proxmoxhomelab-cover](https://github.com/vintagedon/proxmoxlab/assets/4473026/c6b964cd-0d73-47a6-ae1b-7e682c53c2ca)
+# Welcome to the Project Synapse Wiki 🧠
 
-## What is the Proxmox Virtualization Home Lab?
+## Overview
 
-This repository serves as a blueprint and reference point for building a Proxmox cluster for development and learning modern technologies such as virtualization, containers, DevOps, GitOps, automation and more.
+Welcome to the official Wiki for Project Synapse! This project is an ongoing experiment that integrates AI technologies with DevOps practices within a home lab environment. Whether you're here to learn, contribute, or just explore, you'll find all the essential information and documentation to get started and stay up-to-date with the project.
 
-## What and who is the Proxmox Virtualization Home Lab for?
+## What's Inside
 
-Beginners and experienced IT pros can benefit alike from not just the lab itself, but from the experience building out a fully functional cluster. Not to mention a nice project to put on your resume or show off during a job interview.
+This Wiki is your go-to resource for everything related to Project Synapse. Here’s what you can find:
 
-## How to use the Proxmox Virtualization Home Lab
+- **[Project Introduction](https://github.com/your-repo/wiki/Project-Introduction)**: Learn about the vision, goals, and ethical standards guiding Project Synapse.
+- **[Lab Setup Guide](https://github.com/your-repo/wiki/Lab-Setup-Guide)**: Step-by-step instructions for replicating the lab environment.
+- **[Infrastructure Diagrams](https://github.com/your-repo/wiki/Infrastructure-Diagrams)**: Visual representations of the current infrastructure.
+- **[Current Lab Stats](https://github.com/your-repo/wiki/Current-Lab-Stats)**: Up-to-date statistics on lab resources, including hardware specs and usage.
+- **[Current VM List](https://github.com/your-repo/wiki/Current-VM-List)**: A comprehensive list of all VMs running in the lab, along with their configurations.
+- **[AI and ML Workflows](https://github.com/your-repo/wiki/AI-and-ML-Workflows)**: Documentation on the AI models and workflows used in the project.
+- **[DevOps Practices](https://github.com/your-repo/wiki/DevOps-Practices)**: Learn about the CI/CD pipelines, Infrastructure as Code (IaC), and other DevOps methodologies implemented.
+- **[Use Cases and Applications](https://github.com/your-repo/wiki/Use-Cases-and-Applications)**: Real-world applications and case studies stemming from the project.
+- **[Contributing](https://github.com/your-repo/wiki/Contributing)**: Guidelines on how to contribute to Project Synapse.
 
-The wiki is laid out in a modular format, making ad hoc access easy.
+## How to Navigate
 
-### Workflow
+Use the sidebar to navigate through different sections of the Wiki. Each section is designed to be modular, so you can easily find the information you need, whether you’re interested in the lab setup, AI workflows, or contributing to the project.
 
-If you wish to use the wiki as a step by step guide to setting up your own cluster, this is a loose workflow.
+## Getting Started
 
-* Proxmox Cluster
-  - Install, Update and Configure Proxmox
-  - Configure Proxmox Networking
-  - Configure Proxmox Cluster
-  - Configure Cluster Storage
-  - Tips and Tricks
+If you’re new to Project Synapse, we recommend starting with the [Project Introduction](https://github.com/your-repo/wiki/Project-Introduction) to understand the scope and objectives. Once you're familiar with the project, you can explore other sections like the [Lab Setup Guide](https://github.com/your-repo/wiki/Lab-Setup-Guide) or [AI and ML Workflows](https://github.com/your-repo/wiki/AI-and-ML-Workflows) to dive deeper.
+
+## Stay Updated
+
+Make sure to check the [Changelog](https://github.com/your-repo/wiki/Changelog) for the latest updates and project developments. The Wiki is regularly updated to reflect the most current information and progress.
+
+## Contact
+
+Have questions or want to get involved? Reach out to us through our [Contact Page](https://github.com/your-repo/wiki/Contact). We welcome contributions, feedback, and collaboration from the community.
+
+---
+
+Thank you for visiting the Project Synapse Wiki! We hope you find this resource helpful and informative. Happy learning and exploring!
+
