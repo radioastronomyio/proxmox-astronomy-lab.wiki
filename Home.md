@@ -9,7 +9,7 @@ Welcome to the official Wiki for Project Synapse! This project is an ongoing exp
 This Wiki is your go-to resource for everything related to Project Synapse. Here’s what you can find:
 
 - **[Project Introduction](https://github.com/vintagedon/ai-ops-home-lab/wiki/Project-Introduction)**: Learn about the vision, goals, and ethical standards guiding Project Synapse.
-- **[Lab Setup Guide](https://github.com/vintagedon/ai-ops-home-lab/wiki/Lab-Setup-Guide)**: Step-by-step instructions for replicating the lab environment.
+- **[LLMs That We Use](https://github.com/vintagedon/ai-ops-home-lab/wiki/LLMs-(Large-Language-Models))**: Some of the models we use, and the reason that we use them.
 - **[Infrastructure Diagrams](https://github.com/vintagedon/ai-ops-home-lab/wiki/Infrastructure-Diagrams)**: Visual representations of the current infrastructure.
 - **[Mini Lab Hardware Overview](https://github.com/vintagedon/ai-ops-home-lab/wiki/Lab-Hardware:-Mini-Lab-(Prototype))**: Hardware guide to the mini PC lab still up and running, along with some design theory notes.
 - **[Current VM List](https://github.com/vintagedon/ai-ops-home-lab/wiki/Current-VM-List)**: A comprehensive list of all VMs running in the lab, along with their configurations.
