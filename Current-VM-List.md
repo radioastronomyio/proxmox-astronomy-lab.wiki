@@ -27,21 +27,27 @@ This page provides an up-to-date list of all Virtual Machines (VMs) currently ru
 
 ## Detailed VM Descriptions
 
-* ansible01: ansible w/semaphore primary controller
-* dc01 / dc02 (domain controllers): primary and secondary domain controllers; hybrid joined to Entra via AD Connect Sync w/password writeback and passthru enabled
-* docker01: containerized databases: mariadb, postgres, SQL Server 2022 on Linux, mongodb, neo4j, influxdb, redis
-* docker02: containerized apps: ngnix proxy manager, DbGate, 
-* docker03: 'house' docker server: jellyfin, navidrome, Paperless-ngx, firefly III, nextcloud, audiobookshelf
-* gitea01: on-prem repository for Infrastructure as Code, mirrors items to Github and Azure DevOps repositories selectively
-* k8s master01 and workers01-03: RKE2 Kubernetes cluster, 32vCPU, 96GB RAM total
-* loki01: Loki log management
-* monitor01: prometheus server (metrics for the cluster and all VMs)
-* pihole02: DNS filtering for lab traffic w/conditional forwarding to the DCs
-* port01: Portainer, managing docker01, docker02, and docker03
-* puppet01: Configuration management for the lab
-* visualize01: grafana, openwebui, and similar
-* work01: Windows work VDI
-* work02: Linux work server
+# 🖥️ Lab Virtual Machine Overview
+
+| VM Name | Primary Function | Description |
+|---------|------------------|-------------|
+| ansible01 | Ansible Controller | Primary Ansible controller with Semaphore for orchestrating automation tasks across the lab environment. |
+| dc01, dc02 | Domain Controllers | Primary and secondary domain controllers. Hybrid-joined to Microsoft Entra (formerly Azure AD) via AD Connect Sync, with password writeback and passthrough authentication enabled for seamless identity management. |
+| docker01 | Database Containers | Hosts containerized database services including MariaDB, PostgreSQL, SQL Server 2022 on Linux, MongoDB, Neo4j, InfluxDB, and Redis. Provides a variety of database options for development and testing. |
+| docker02 | Application Containers | Runs containerized applications such as Nginx Proxy Manager for reverse proxy and load balancing, and DbGate for database management and administration. |
+| docker03 | Home Server Applications | 'House' docker server hosting various personal and productivity applications: Jellyfin (media server), Navidrome (music streaming), Paperless-ngx (document management), Firefly III (personal finance management), Nextcloud (file hosting), and Audiobookshelf (audiobook server). |
+| gitea01 | On-Premises Git Server | Hosts Gitea, an on-premises repository for Infrastructure as Code (IaC). Selectively mirrors repositories to GitHub and Azure DevOps for backup and collaboration. |
+| k8s master01, workers01-03 | Kubernetes Cluster | RKE2 Kubernetes cluster with one master and three worker nodes. Total resources: 32 vCPUs, 96GB RAM. Used for container orchestration and microservices deployment. |
+| loki01 | Log Management | Runs Loki for centralized log aggregation and management across the lab environment. |
+| monitor01 | Metrics Collection | Prometheus server collecting and storing metrics from all VMs and the Kubernetes cluster for monitoring and alerting purposes. |
+| pihole02 | DNS Filtering | Provides DNS filtering for lab traffic with conditional forwarding to the domain controllers, enhancing network security and control. |
+| port01 | Container Management | Hosts Portainer for easy management and orchestration of Docker containers on docker01, docker02, and docker03. |
+| puppet01 | Configuration Management | Puppet server for automated configuration management across the lab, ensuring consistency and ease of maintenance. |
+| visualize01 | Data Visualization | Runs Grafana for metrics visualization and OpenWebUI for AI-assisted data analysis and reporting. |
+| work01 | Windows Work Environment | Windows 11 Pro 'work' VDI, Entra-Joined, Auto-Pilot, Intune Managed |
+| work02 | Linux Work Server | Linux-based server for development, testing, and running various work-related applications and services. |
+
+This table provides an overview of the virtual machines in our lab environment, detailing their primary functions and roles within the infrastructure. Each VM is designed to fulfill specific purposes, from identity management and containerization to monitoring and productivity applications, creating a comprehensive and diverse lab setup for various testing and development scenarios.
 
 ## Update Log
 - **[Sep 1 2024]**: Refresh of original wiki page
