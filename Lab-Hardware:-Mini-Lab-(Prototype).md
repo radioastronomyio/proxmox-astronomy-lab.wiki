@@ -19,6 +19,16 @@ The idea currently is to keep the mini lab as a 'sub-cluster' for compute and mo
 
 The concentration is always on entperise-grade features in a small form factor without breaking the bank.
 
+## 💽 Hardware Notes
+
+Some of the equipment I use and my thoughts:
+
+* nVME SSD drives: Samsung PM983. Great drives with high endurance. Can be had with 80%+ life left on eBay; 1.92TB for ~$135.00 on eBay, 3.84TB for ~$275. 1.3 DWPD; this will last you a LONG time in a home lab
+* SATA SSD drives: Intel DC4510; general workload drive with good performance and high endurance. Can be had with 80%+ life left on eBay; 1.92TB for ~$130.00 on eBay, 3.84TB for ~$300. 1.3 DWPD; this will last you a LONG time in a home lab
+* SAS HDD drives: Hitachi Ultrastar HE8 Helium drives, **all day long**. The QNAP has been running these for almost 6y and had 2 failures with thousands of power on hours logged. The 12G SAS version HUH728080AL5201 can be found on Ebay for ~$60
+* Networking Cards: Mellanox ConnectX-4 Lx CX4121C. A dual 10G/25G port card with wide compatibility including QNAP and Proxmox.
+* 2.5Gbps Switches: The market has been flooded with these 2.5Gbps/10Gbps budget switches. I've found both Mokerlink and Sodola to have solid managed switches with features like dynamic LACP, SNMP for monitoring, and other enterprise features.
+
 ## 🧩 Node Specifications
 
 ### 💻 Node01 - Node03 (Mini PCs)
@@ -46,6 +56,10 @@ These mini PCs are a bit of a recent revolution, and are built around laptop gam
 ![acemagician-minipc-back](https://github.com/vintagedon/proxmoxlab/assets/4473026/109a4235-d1a2-4e84-abca-a873c41170b3)
 
 ### 🖥️ Node04 (AI Worker)
+
+In the mini PC framework, it's just not possible to get to 10G speeds in any kind of plug-and-play way. There are some SFF options, but not mini PC. In the same vein, there are some eGPU options, but they run on PCIex4, which cripples any cards capable of doing 'real' AI work.
+
+Thus, node04 is a desktop build in a spacious case, with tons of cooling and a 360mm AIO for the CPU. It's also using a Connect X-4 dual port 10G (SFP+)/25G (SFP28).
 
 | Component | Specification |
 |-----------|---------------|
@@ -128,3 +142,7 @@ Note: DWPD = Drive Writes Per Day, indicating the number of times the entire dri
 7. 💰 **Cost-Effective Enterprise Features**: By leveraging a mix of new mini PCs and used enterprise gear, the lab provides enterprise-grade features and performance at a fraction of the cost of new equipment.
 
 This lab design provides a robust platform for experimenting with various enterprise technologies, DevOps practices, and modern infrastructure concepts, all while maintaining a relatively compact and energy-efficient footprint.
+
+## 🖼️ Latest Lab Photo
+
+![PXL_20240830_044038905](https://github.com/user-attachments/assets/e3d7b757-26c9-4cca-9bd5-b98bb5e4eee0)
