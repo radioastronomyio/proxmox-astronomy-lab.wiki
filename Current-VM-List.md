@@ -4,26 +4,50 @@
 
 This page provides an up-to-date list of all Virtual Machines (VMs) currently running in the Project Synapse lab environment. Each VM is configured to support various aspects of the lab’s infrastructure, from AI workloads to DevOps practices. This list will be regularly updated as the lab evolves and new VMs are added or existing ones are reconfigured.
 
-## VM Table
+## VM Table w/Node Capacity
 
-| VM Name       | vCPUs | vRAM  | OS Disk   | OS          | Description                         |
-|---------------|-------|-------|-----------|-------------|-------------------------------------|
-| dc01          | 2     | 6144  | nvme 125G | Server 2022 | Primary Domain Controller (PDC)     |
-| monitor01     | 2     | 4096  | nvme 32G  | Ubuntu 2404 | Prometheus                          |
-| k8sworker01   | 8     | 32768 | nvme 32G  | Ubuntu 2404 | RKE2 Worker                         |
-| pihole02      | 1     | 2048  | nvme 32G  | Ubuntu 2404 | Lab Pihole w/Conditional Forwarding |
-| gitea01       | 1     | 2048  | nvme 32G  | Ubuntu 2404 | Local repository for IaC            |
-| ansible01     | 1     | 2048  | nvme 32G  | Ubuntu 2404 | Ansible control node                |
-| docker01      | 4     | 16384 | nvme 32G  | Ubuntu 2404 | Databases / Light support apps      |
-| k8sworker02   | 8     | 32758 | nvme 32G  | Ubuntu 2404 | RKE2 Worker                         |
-| k8sworker03   | 8     | 32768 | nvme 32G  | Ubuntu 2404 | RKE2 Worker                         |
-| loki01        | 1     | 2048  | nvme 32G  | Ubuntu 2404 | Log aggregation (Loki)              |
-| visualize01   | 1     | 2048  | nvme 32G  | Ubuntu 2404 | Grafana                             |
-| dc02          | 2     | 6144  | nvme 125G | Server 2022 | Read-Only Domain Controller (RODC)  |
-| work01        | 2     | 6144  | nvme 125G | Server 2022 | Work VDI                            |
-| work02        | 1     | 2048  | nvme 32G  | Server 2022 | Work VDI                            |
-| port01        | 1     | 2048  | nvme 32G  | Ubuntu 2404 | Portainer Business Edition          |
-| k8smaster01   | 4     | 8192  | nvme 32G  | Ubuntu 2404 | RKE2 Master                         |
+### Node01
+| VM Name     | Cores | RAM   | Disk  | Node  |
+|-------------|-------|-------|-------|-------|
+| dc01        | 2     | 6144  | 125G  | node01 |
+| work01      | 2     | 6144  | 125G  | node01 |
+| monitor01   | 2     | 4096  | 32G   | node01 |
+| k8sworker01 | 8     | 32768 | 32G   | node01 |
+| pihole02    | 1     | 2048  | 32G   | node01 |
+
+### Node02
+| VM Name     | Cores | RAM   | Disk  | Node  |
+|-------------|-------|-------|-------|-------|
+| gitea01     | 1     | 2048  | 32G   | node02 |
+| ansible01   | 1     | 2048  | 32G   | node02 |
+| docker01    | 4     | 16384 | 32G   | node02 |
+| k8sworker02 | 8     | 32758 | 32G   | node02 |
+
+### Node03
+| VM Name     | Cores | RAM   | Disk  | Node  |
+|-------------|-------|-------|-------|-------|
+| k8sworker03 | 8     | 32768 | 32G   | node03 |
+| loki01      | 1     | 2048  | 32G   | node03 |
+| visualize01 | 1     | 2048  | 32G   | node03 |
+| docker02    | 4     | 16384 | 32G   | node03 |
+
+### Node04
+| VM Name     | Cores | RAM   | Disk  | Node  |
+|-------------|-------|-------|-------|-------|
+| dc02        | 2     | 6144  | 125G  | node04 |
+| work02      | 1     | 2048  | 32G   | node04 |
+| port01      | 1     | 2048  | 32G   | node04 |
+| k8smaster01 | 4     | 8192  | 32G   | node04 |
+| docker03    | 2     | 8192  | 32G   | node04 |
+
+### Node Capacity Summary
+
+| Node   | Cores Used | Total Cores | % Core Usage | RAM Used  | Total RAM | % RAM Usage | Disk Used | Total Disk | % Disk Usage |
+|--------|------------|-------------|--------------|-----------|-----------|-------------|-----------|------------|--------------|
+| node01 | 15         | 16          | 93.75%       | 50,048 MB | 64,000 MB | 78.20%      | 346 GB    | 2,000 GB   | 17.30%       |
+| node02 | 14         | 16          | 87.50%       | 53,238 MB | 64,000 MB | 83.19%      | 128 GB    | 2,000 GB   | 6.40%        |
+| node03 | 14         | 16          | 87.50%       | 53,238 MB | 64,000 MB | 83.19%      | 128 GB    | 2,000 GB   | 6.40%        |
+| node04 | 10         | 16          | 62.50%       | 26,624 MB | 128,000 MB | 20.80%      | 253 GB    | 4,000 GB   | 6.33%        |
 
 ## Detailed VM Descriptions
 
