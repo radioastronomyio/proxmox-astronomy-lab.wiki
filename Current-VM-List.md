@@ -6,48 +6,54 @@ This page provides an up-to-date list of all Virtual Machines (VMs) currently ru
 
 ## VM Table w/Node Capacity
 
+Note that this section changes a lot. Am moving most VM workloads to containerized workloads, which some will then be moved into the k8s cluster.
+
+Oversubscribing vCPU: since this is a lab environment and not under a production 24/7 workload, I do allow some core oversubscribing, but generally not more than 125%-150%.
+
+For core/RAM balance, nodes 1-3 are 1 vCPU = 4GB of RAM, while node4 is 1 vCPU = 8GB of vRAM. This can vary, but is a good rule of thumb when assigning core/RAM usage.
+
 ### Node01
-| VM Name     | Cores | RAM   | Disk  | Node  |
-|-------------|-------|-------|-------|-------|
-| dc01        | 2     | 6144  | 125G  | node01 |
-| work01      | 2     | 6144  | 125G  | node01 |
-| monitor01   | 2     | 4096  | 32G   | node01 |
-| k8sworker01 | 8     | 32768 | 32G   | node01 |
-| pihole02    | 1     | 2048  | 32G   | node01 |
+| VM Name     | Cores | RAM   | Disk 1 | Disk 2 | Node  |
+|-------------|-------|-------|--------|--------|-------|
+| dc01        | 2     | 6144  | 125G   | N/A    | node01 |
+| work01      | 2     | 6144  | 125G   | N/A    | node01 |
+| monitor01   | 2     | 4096  | 32G    | 250G   | node01 |
+| k8sworker01 | 8     | 32768 | 32G    | 250G   | node01 |
+| pihole02    | 1     | 2048  | 32G    | N/A    | node01 |
 
 ### Node02
-| VM Name     | Cores | RAM   | Disk  | Node  |
-|-------------|-------|-------|-------|-------|
-| gitea01     | 1     | 2048  | 32G   | node02 |
-| ansible01   | 1     | 2048  | 32G   | node02 |
-| docker01    | 4     | 16384 | 32G   | node02 |
-| k8sworker02 | 8     | 32758 | 32G   | node02 |
+| VM Name     | Cores | RAM   | Disk 1 | Disk 2 | Node  |
+|-------------|-------|-------|--------|--------|-------|
+| gitea01     | 1     | 2048  | 32G    | N/A    | node02 |
+| ansible01   | 1     | 2048  | 32G    | N/A    | node02 |
+| docker01    | 4     | 16384 | 32G    | 250G   | node02 |
+| k8sworker02 | 8     | 32758 | 32G    | 250G   | node02 |
 
 ### Node03
-| VM Name     | Cores | RAM   | Disk  | Node  |
-|-------------|-------|-------|-------|-------|
-| k8sworker03 | 8     | 32768 | 32G   | node03 |
-| loki01      | 1     | 2048  | 32G   | node03 |
-| visualize01 | 1     | 2048  | 32G   | node03 |
-| docker02    | 4     | 16384 | 32G   | node03 |
+| VM Name     | Cores | RAM   | Disk 1 | Disk 2 | Node  |
+|-------------|-------|-------|--------|--------|-------|
+| k8sworker03 | 8     | 32768 | 32G    | 250G   | node03 |
+| loki01      | 1     | 2048  | 32G    | N/A    | node03 |
+| visualize01 | 1     | 2048  | 32G    | N/A    | node03 |
+| docker02    | 4     | 16384 | 32G    | 250G   | node03 |
 
 ### Node04
-| VM Name     | Cores | RAM   | Disk  | Node  |
-|-------------|-------|-------|-------|-------|
-| dc02        | 2     | 6144  | 125G  | node04 |
-| work02      | 1     | 2048  | 32G   | node04 |
-| port01      | 1     | 2048  | 32G   | node04 |
-| k8smaster01 | 4     | 8192  | 32G   | node04 |
-| docker03    | 2     | 8192  | 32G   | node04 |
+| VM Name     | Cores | RAM   | Disk 1 | Disk 2 | Node  |
+|-------------|-------|-------|--------|--------|-------|
+| dc02        | 2     | 6144  | 125G   | N/A    | node04 |
+| work02      | 1     | 2048  | 32G    | N/A    | node04 |
+| port01      | 1     | 2048  | 32G    | N/A    | node04 |
+| k8smaster01 | 4     | 8192  | 32G    | N/A    | node04 |
+| docker03    | 2     | 8192  | 32G    | 250G   | node04 |
 
 ### Node Capacity Summary
 
-| Node   | Cores Used | Total Cores | % Core Usage | RAM Used  | Total RAM | % RAM Usage | Disk Used | Total Disk | % Disk Usage |
-|--------|------------|-------------|--------------|-----------|-----------|-------------|-----------|------------|--------------|
-| node01 | 15         | 16          | 93.75%       | 50,048 MB | 64,000 MB | 78.20%      | 346 GB    | 2,000 GB   | 17.30%       |
-| node02 | 14         | 16          | 87.50%       | 53,238 MB | 64,000 MB | 83.19%      | 128 GB    | 2,000 GB   | 6.40%        |
-| node03 | 14         | 16          | 87.50%       | 53,238 MB | 64,000 MB | 83.19%      | 128 GB    | 2,000 GB   | 6.40%        |
-| node04 | 10         | 16          | 62.50%       | 26,624 MB | 128,000 MB | 20.80%      | 253 GB    | 4,000 GB   | 6.33%        |
+| Node   | Cores Used | Total Cores | % Core Usage | RAM Used  | Total RAM | % RAM Usage | Disk 1 Used | Disk 2 Used | Total Disk | % Disk Usage |
+|--------|------------|-------------|--------------|-----------|-----------|-------------|-------------|-------------|------------|--------------|
+| node01 | 15         | 16          | 93.75%       | 50,048 MB | 64,000 MB | 78.20%      | 346 GB      | 500 GB      | 2,500 GB   | 33.84%       |
+| node02 | 14         | 16          | 87.50%       | 53,238 MB | 64,000 MB | 83.19%      | 128 GB      | 500 GB      | 2,500 GB   | 25.12%       |
+| node03 | 14         | 16          | 87.50%       | 53,238 MB | 64,000 MB | 83.19%      | 128 GB      | 500 GB      | 2,500 GB   | 25.12%       |
+| node04 | 10         | 16          | 62.50%       | 26,624 MB | 128,000 MB | 20.80%      | 253 GB      | 250 GB      | 4,250 GB   | 11.82%       |
 
 ## Detailed VM Descriptions
 
